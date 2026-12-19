@@ -14,10 +14,14 @@
 <img src="https://img.shields.io/badge/%F0%9F%94%A5%20AirDrop-%E5%85%A8%E5%8F%8C%E5%90%91%20%E2%9C%94-0078D7?style=for-the-badge&logo=apple&logoColor=white" alt="airdrop"/>
 <br/>
 <img src="https://img.shields.io/badge/%F0%9F%9B%B0%EF%B8%8F%20Armbian-%E8%BD%AF%E8%B7%AF%E7%94%B1-2980B9?style=for-the-badge&logo=arm&logoColor=white" alt="armbian"/>
-<img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20NAS-PVE%20%C2%B7%20ZFS%20%C2%B7%20Docker-E76F51?style=for-the-badge&logo=proxmox&logoColor=white" alt="nas"/>
+<img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20NAS-PVE%20%C2%B7%20ZFS%20%C2%B7%20Docker-E76F51?style=for-the-badge" alt="nas"/>
 <img src="https://img.shields.io/badge/%F0%9F%8E%B5%20Hi-Fi-Roon%20%C2%B7%20TOPPING-1DB954?style=for-the-badge&logo=roon&logoColor=white" alt="hifi"/>
 <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20Agent-Claude%20Code%20%C2%B7%20MCP-D97706?style=for-the-badge&logo=openai&logoColor=white" alt="ai"/>
 <img src="https://img.shields.io/badge/%F0%9F%8E%AE%20%E4%B8%B2%E6%B5%81-Moonlight%20%C2%B7%20Sunshine-8E44AD?style=for-the-badge&logo=steam&logoColor=white" alt="stream"/>
+<br/>
+<img src="https://img.shields.io/badge/%F0%9F%AA%9F%20Windows%2011-%E6%97%A5%E5%B8%B8%E4%B8%BB%E5%8A%9B-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="windows"/>
+<img src="https://img.shields.io/badge/%F0%9F%8D%8F%20iOS%2FiPadOS-27-111111?style=for-the-badge&logo=ios&logoColor=white" alt="ios"/>
+<img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8-%E8%BF%9C%E7%A8%8B%E5%B8%B8%E9%A9%BB-FF8C00?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="cloud"/>
 
 <br/><br/>
 
@@ -126,7 +130,7 @@ kind: 数字基建 DIY 玩家
 
 *I'm all about automation, self-hosting and making things just work.*
 
-<a href="https://t.me/"><img src="https://img.shields.io/badge/Telegram-%23LAOJULAO-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://t.me/wsdbb72"><img src="https://img.shields.io/badge/Telegram-%40wsdbb72-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 <a href="https://github.com/wsdbb72"><img src="https://img.shields.io/badge/GitHub-%40wsdbb72-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
