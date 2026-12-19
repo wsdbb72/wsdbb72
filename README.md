@@ -84,11 +84,11 @@ spec:
 
 ## 📈 Data Vault / 数据保险库
 
-<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/0D1117/profile-details.svg" />
-<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/0D1117/productive-time.svg" />
+<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/github_dark/profile-details.svg" />
+<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/github_dark/productive-time.svg" />
 <br/>
-<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/0D1117/repos-per-language.svg" />
-<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/0D1117/most-commit-language.svg" />
+<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/github_dark/repos-per-language.svg" />
+<img height="150" src="https://raw.githubusercontent.com/wsdbb72/wsdbb72/profile-summary-cards/github_dark/most-commit-language.svg" />
 
 </div>
 
