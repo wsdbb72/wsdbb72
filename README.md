@@ -15,7 +15,7 @@
 <br/>
 <img src="https://img.shields.io/badge/%F0%9F%9B%B0%EF%B8%8F%20Armbian-%E8%BD%AF%E8%B7%AF%E7%94%B1-2980B9?style=for-the-badge&logo=arm&logoColor=white" alt="armbian"/>
 <img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20NAS-PVE%20%C2%B7%20ZFS%20%C2%B7%20Docker-E76F51?style=for-the-badge" alt="nas"/>
-<img src="https://img.shields.io/badge/%F0%9F%8E%B5%20Hi-Fi-Roon%20%C2%B7%20TOPPING-1DB954?style=for-the-badge&logo=roon&logoColor=white" alt="hifi"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%B5%20Hi-Fi-Roon%20%C2%B7%20TOPPING-1DB954?style=for-the-badge" alt="hifi"/>
 <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20Agent-Claude%20Code%20%C2%B7%20MCP-D97706?style=for-the-badge&logo=openai&logoColor=white" alt="ai"/>
 <img src="https://img.shields.io/badge/%F0%9F%8E%AE%20%E4%B8%B2%E6%B5%81-Moonlight%20%C2%B7%20Sunshine-8E44AD?style=for-the-badge&logo=steam&logoColor=white" alt="stream"/>
 <br/>
