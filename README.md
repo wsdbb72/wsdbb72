@@ -43,7 +43,7 @@
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" />
 
 <div align="center">
 
@@ -56,13 +56,14 @@ apiVersion: julao/v1
 kind: 数字基建 DIY 玩家
 阵线: [Hackintosh / OpenCore, 软路由, NAS · PVE · ZFS, Hi-Fi 信号链, AI Agent, 游戏串流]
 原则: [开源优先, 自托管优先, 为参数买单不为品牌买单, 不被任何生态锁定]
+现在: [ESP32 AI 语音终端, 给 README 加特效, 折腾下一个服务]
 路线图:
   - "PC → NAS → Docker → Roon → DAC → 音箱"
   - "ESP32 → AI Agent → API → LLM"
   - "Mac → OpenCore → Kext → AMD GPU"
 ```
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" />
 
 <div align="center">
 
@@ -77,40 +78,13 @@ kind: 数字基建 DIY 玩家
 
 </div>
 
----
-
-<div align="center">
-
-## 📈 Data Vault / 数据保险库
-
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wsdbb72&theme=github_dark" />
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wsdbb72&theme=github_dark" />
-<br/>
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wsdbb72&theme=github_dark" />
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wsdbb72&theme=github_dark" />
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 Stats & Insights / 数据看板
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=wsdbb72&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=C9D1D9&ring_color=F85D7F" />
-<img height="170" src="https://streak-stats.demolab.com?user=wsdbb72&hide_border=true&background=0D1117&ring=F85D7F&fire=FF8C00&currStreakLabel=F85D7F&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wsdbb72&layout=compact&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&langs_count=10" />
-
-</div>
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" />
 
 <div align="center">
 
 ## 🚀 Featured Projects / 代表作
 
-*从 Hackintosh 到软路由，从音乐库到 AI 视频 —— 每一个都是为「我自己用」而生的真·需求驱动项目*
+*每一个都源于真实需求 —— 为「我自己用」而写，顺手开源*
 
 <a href="https://github.com/wsdbb72/MusicOps"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=MusicOps&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 <a href="https://github.com/wsdbb72/video2api-skill"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=video2api-skill&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
@@ -122,13 +96,32 @@ kind: 数字基建 DIY 玩家
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" />
 
 <div align="center">
 
-## 📬 收 到 我 的 信 号
+## 📊 Stats & Insights / 数据看板
 
-*I'm all about automation, self-hosting and making things just work.*
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wsdbb72&theme=github_dark" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wsdbb72&theme=github_dark" />
+<br/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wsdbb72&theme=github_dark" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wsdbb72&theme=github_dark" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=wsdbb72&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=C9D1D9&ring_color=F85D7F&rank_icon=github&include_all_commits=true&count_private=true" />
+<img height="170" src="https://streak-stats.demolab.com?user=wsdbb72&locale=zh_Hans&hide_border=true&background=0D1117&ring=F85D7F&fire=FF8C00&currStreakLabel=F85D7F&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" />
+<br/>
+<img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wsdbb72&layout=donut&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&langs_count=8" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" />
+
+<div align="center">
+
+## 📬 Signal Me / 来点信号
+
+*同样是 Hackintosh / 软路由 / Hi-Fi / AI 折腾人？欢迎来交换信号。*
 
 <a href="https://t.me/wsdbb72"><img src="https://img.shields.io/badge/Telegram-%40wsdbb72-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 <a href="https://github.com/wsdbb72"><img src="https://img.shields.io/badge/GitHub-%40wsdbb72-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -146,5 +139,5 @@ kind: 数字基建 DIY 玩家
 
 <!-- ═══════════ 底部波浪 ═══════════ -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,31&height=160&section=footer&text=Thanks%20for%20stopping%20by&fontSize=32&fontColor=ffffff&animation=blinking" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,31&height=160&section=footer&text=%E4%B8%80%E8%B5%B7%E6%8A%98%E8%85%BE%EF%BC%8C%E6%B0%B8%E4%B8%8D%E6%95%A3%E5%9C%BA&fontSize=36&fontColor=ffffff&animation=blinking" width="100%"/>
 </div>
