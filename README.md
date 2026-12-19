@@ -9,7 +9,7 @@
 <!-- ═══════════ 徽章墙 ═══════════ -->
 <a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20Repos-23-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="repos"/></a>
 <a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Follow%20Me-8E44AD?style=for-the-badge&logo=github&logoColor=white" alt="followers"/></a>
-<img src="https://img.shields.io/badge/%F0%9F%91%80%20Views-3087-ff69b4?style=for-the-badge" alt="views"/>
+<img src="https://komarev.com/ghpvc/?username=wsdbb72&base=3087&label=%F0%9F%91%80%20Views&color=ff69b4&style=for-the-badge" alt="views"/>
 <img src="https://img.shields.io/badge/%F0%9F%8D%8E%20macOS%20Tahoe-26.7-black?style=for-the-badge&logo=apple&logoColor=white" alt="macos"/>
 <img src="https://img.shields.io/badge/%F0%9F%94%A5%20AirDrop-%E5%85%A8%E5%8F%8C%E5%90%91%20%E2%9C%94-0078D7?style=for-the-badge&logo=apple&logoColor=white" alt="airdrop"/>
 <br/>
