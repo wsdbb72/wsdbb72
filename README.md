@@ -73,7 +73,7 @@ kind: 数字基建 DIY 玩家
   <img src="https://skillicons.dev/icons?i=python,go,js,cs,vue,swift,apple,linux,docker,git,githubactions,nginx&theme=dark&perline=12&v=2" />
 </a>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,mysql,redis,md,vscode,arch,powershell,raspberrypi,cloudflare,bash,webpack,nodejs&theme=dark&perline=12&v=2" />
+  <img src="https://skillicons.dev/icons?i=fastapi,mysql,redis,md,vscode,arch,powershell,raspberrypi,cloudflare,bash,webpack,nodejs&theme=dark&perline=12&v=2" />
 </a>
 
 </div>
