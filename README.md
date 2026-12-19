@@ -4,15 +4,20 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,31&height=220&section=header&text=wsdbb72&fontSize=72&fontColor=ffffff&fontAlignY=32&desc=%E6%8A%98%E8%85%BE%E4%B8%8D%E6%AD%A2%20%C2%B7%20%E5%BC%80%E6%BA%90%E8%87%AA%E6%89%98%E7%AE%A1%20%C2%B7%20%E4%BB%8E%E7%A1%AC%E4%BB%B6%E5%88%B0%E5%85%A8%E6%A0%88&descSize=18&descAlignY=58&animation=twinkling" width="100%" />
 
 <!-- ═══════════ 打字机动画 ═══════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=800&color=F85D7F&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=120&lines=%E2%9A%A1+DIY+%E7%8E%A9%E5%AE%B6+%C2%B7+%E6%95%B0%E5%AD%97%E5%9F%BA%E5%BB%BA+%C2%B7+%E6%8A%80%E6%9C%AF%E8%87%AA%E7%94%B1%E4%B8%BB%E4%B9%89%E8%80%85;%F0%9F%8D%8E+Hackintosh+%C2%B7+%E8%BD%AF%E8%B7%AF%E7%94%B1+%C2%B7+Hi-Fi+%C2%B7+Roon+%C2%B7+AI+Agent;%F0%9F%90%8B+NAS+%C2%B7+Docker+%C2%B7+Ollama+%C2%B7+ESP32+%C2%B7+%E6%B2%A1%E6%9C%89%E6%88%91%E6%8A%98%E8%85%BE%E4%B8%8D%E5%87%BA%E6%9D%A5%E7%9A%84%E6%9C%8D%E5%8A%A1" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=F85D7F&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=120&lines=%E2%9A%A1+%E6%8A%98%E8%85%BE%E7%9A%84%E6%9C%AC%E8%B4%A8%EF%BC%9A%E6%8A%8A%E7%8B%AC%E7%AB%8B%E7%9A%84%E4%B8%9C%E8%A5%BF%E8%BF%9E%E6%88%90%E8%87%AA%E5%B7%B1%E7%9A%84%E7%B3%BB%E7%BB%9F;%F0%9F%8D%8E+Hackintosh+%C2%B7+%F0%9F%93%A1+%E8%BD%AF%E8%B7%AF%E7%94%B1+%C2%B7+%F0%9F%97%84%EF%B8%8F+NAS+%C2%B7+%F0%9F%8E%B5+Hi-Fi+%C2%B7+%F0%9F%A4%96+AI+Agent;%F0%9F%8C%90+%E5%BC%80%E6%BA%90%E4%BC%98%E5%85%88+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E4%BC%98%E5%85%88+%C2%B7+%E6%8A%80%E6%9C%AF%E8%87%AA%E7%94%B1%E4%B8%BB%E4%B9%89%E8%80%85" alt="typing" />
 
 <!-- ═══════════ 徽章墙 ═══════════ -->
 <a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20Repos-23-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="repos"/></a>
 <a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Follow%20Me-8E44AD?style=for-the-badge&logo=github&logoColor=white" alt="followers"/></a>
 <img src="https://img.shields.io/badge/%F0%9F%91%80%20Views-3087-ff69b4?style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/badge/%F0%9F%8D%80%20macOS%20Tahoe-26.7-black?style=for-the-badge&logo=apple&logoColor=white" alt="macos"/>
-<img src="https://img.shields.io/badge/%F0%9F%94%A5%20Intel%20AX210-AirDrop%20%E2%9C%94-0078D7?style=for-the-badge&logo=intel&logoColor=white" alt="ax210"/>
-<img src="https://img.shields.io/badge/%F0%9F%9B%B0%EF%B8%8F%20Armbian-%E8%BD%AF%E8%B7%AF%E7%94%B1%2F%E6%97%81%E8%B7%AF%E7%94%B1-2980B9?style=for-the-badge&logo=arm&logoColor=white" alt="armbian"/>
+<img src="https://img.shields.io/badge/%F0%9F%8D%8E%20macOS%20Tahoe-26.7-black?style=for-the-badge&logo=apple&logoColor=white" alt="macos"/>
+<img src="https://img.shields.io/badge/%F0%9F%94%A5%20AirDrop-%E5%85%A8%E5%8F%8C%E5%90%91%20%E2%9C%94-0078D7?style=for-the-badge&logo=apple&logoColor=white" alt="airdrop"/>
+<br/>
+<img src="https://img.shields.io/badge/%F0%9F%9B%B0%EF%B8%8F%20Armbian-%E8%BD%AF%E8%B7%AF%E7%94%B1-2980B9?style=for-the-badge&logo=arm&logoColor=white" alt="armbian"/>
+<img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F%20NAS-PVE%20%C2%B7%20ZFS%20%C2%B7%20Docker-E76F51?style=for-the-badge&logo=proxmox&logoColor=white" alt="nas"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%B5%20Hi-Fi-Roon%20%C2%B7%20TOPPING-1DB954?style=for-the-badge&logo=roon&logoColor=white" alt="hifi"/>
+<img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20Agent-Claude%20Code%20%C2%B7%20MCP-D97706?style=for-the-badge&logo=openai&logoColor=white" alt="ai"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%AE%20%E4%B8%B2%E6%B5%81-Moonlight%20%C2%B7%20Sunshine-8E44AD?style=for-the-badge&logo=steam&logoColor=white" alt="stream"/>
 
 <br/><br/>
 
@@ -45,30 +50,12 @@
 ```yaml
 apiVersion: julao/v1
 kind: 数字基建 DIY 玩家
-metadata:
-  name: wsdbb72
-  坐标: 中国大陆 (UTC+8)
-  信念: 技术自由 · 开源优先 · 自托管优先 · 不被任何生态锁定
-spec:
-  阵营:
-    - "🍎 Hackintosh / OpenCore 深度折腾 (macOS Tahoe · AMD RDNA4 · AX210 AirDrop 全双向)"
-    - "🖥️ PC DIY 调校狂 (i5-14600K · RX 9070 GRE · Gear1/CL16/CR1 · BIOS 微码都研究)"
-    - "🗄️ 家庭服务器党 (Debian + PVE + ZFS + Docker · Emby/Roon/Navidrome/Komga 全家桶)"
-    - "📡 网络基建狂魔 (Armbian 软路由 · WireGuard · AdGuard Home · 2.5G · 反代/CDN)"
-    - "🎵 Hi-Fi 信号链洁癖 (TOPPING DAC · 漫步者 MR4 · 铁三角 · 平衡输出/DSD Native)"
-    - "🤖 AI Agent 探索者 (Claude Code · Codex · MCP · Ollama · 本地量化推理)"
-    - "🔧 嵌入式 DIY (ESP32 独立 AI 语音终端构想中 · 拒绝从零造轮子)"
-    - "🎮 游戏串流技术党 (Sunshine/Moonlight · Proton/Bazzite · 手柄映射)"
-  常用语言: [Python, Go, JavaScript, C#, Vue, Shell]
-  原则:
-    - 能自动化的绝不手动
-    - 能跑在自己服务器上的绝不跑在别人的云上
-    - 有成熟开源项目绝不重新造轮子
-    - 为参数买单, 不为品牌溢价买单
-  连接一切:
-    - "PC → NAS → Docker → Roon → DAC → 音箱"
-    - "ESP32 → AI Agent → API → LLM"
-    - "Mac → OpenCore → Kext → AMD GPU"
+阵线: [Hackintosh / OpenCore, 软路由, NAS · PVE · ZFS, Hi-Fi 信号链, AI Agent, 游戏串流]
+原则: [开源优先, 自托管优先, 为参数买单不为品牌买单, 不被任何生态锁定]
+路线图:
+  - "PC → NAS → Docker → Roon → DAC → 音箱"
+  - "ESP32 → AI Agent → API → LLM"
+  - "Mac → OpenCore → Kext → AMD GPU"
 ```
 
 ---
