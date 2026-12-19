@@ -8,7 +8,7 @@
 
 <!-- ═══════════ 徽章墙 ═══════════ -->
 <a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20Repos-23-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="repos"/></a>
-<a href="https://github.com/wsdbb72/followers"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Follow%20Me-8E44AD?style=for-the-badge&logo=github&logoColor=white" alt="followers"/></a>
+<a href="https://github.com/wsdbb72?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Follow%20Me-8E44AD?style=for-the-badge&logo=github&logoColor=white" alt="followers"/></a>
 <img src="https://komarev.com/ghpvc/?username=wsdbb72&label=%F0%9F%91%80%20Views&color=ff69b4&style=for-the-badge" alt="views"/>
 <img src="https://img.shields.io/badge/%F0%9F%8D%80%20macOS%20Tahoe-26.7-black?style=for-the-badge&logo=apple&logoColor=white" alt="macos"/>
 <img src="https://img.shields.io/badge/%F0%9F%94%A5%20Intel%20AX210-AirDrop%20%E2%9C%94-0078D7?style=for-the-badge&logo=intel&logoColor=white" alt="ax210"/>
@@ -70,7 +70,7 @@ spec:
 ## 🧰 Tech Stack / 我的兵器库
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,go,js,csharp,objectivecpp,vue,apple,linux,docker,git,githubactions,nginx&theme=dark&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,go,js,cs,swift,vue,apple,linux,docker,git,githubactions,nginx&theme=dark&perline=12" />
 </a>
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=py,mysql,redis,md,vscode,arch,powershell,raspberrypi,cloudflare,bash,webpack,nodejs&theme=dark&perline=12" />
