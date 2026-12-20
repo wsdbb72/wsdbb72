@@ -90,7 +90,7 @@ kind: 数字基建 DIY 玩家
 <a href="https://github.com/wsdbb72/video2api-skill"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=video2api-skill&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 <a href="https://github.com/wsdbb72/musicops-tgbot"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=musicops-tgbot&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 <br/>
-<a href="https://github.com/wsdbb72/Reims-Go"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=Reims-Go&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
+<a href="https://github.com/wsdbb72/antigravity-bridge"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=antigravity-bridge&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 <a href="https://github.com/wsdbb72/opamp-enhance"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=opamp-enhance&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 <a href="https://github.com/wsdbb72/julao-smanga"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=wsdbb72&repo=julao-smanga&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&icon_color=F8D866"/></a>
 
